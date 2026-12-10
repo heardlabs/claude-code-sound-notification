@@ -1,0 +1,34 @@
+{
+  "name": "claude-code-sound-notification",
+  "version": "1.0.0",
+  "description": "Claude Code sound notification: play a sound and show a desktop notification when Claude Code finishes or needs your input or approval. Free, MIT, no API key. By Heard (heard.dev).",
+  "keywords": [
+    "claude-code",
+    "claude code",
+    "sound",
+    "notification",
+    "hooks",
+    "claude-code-hooks",
+    "stop-hook",
+    "notification-hook",
+    "permission-prompt",
+    "heard"
+  ],
+  "homepage": "https://github.com/heardlabs/claude-code-sound-notification#readme",
+  "bugs": "https://github.com/heardlabs/claude-code-sound-notification/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heardlabs/claude-code-sound-notification.git"
+  },
+  "license": "MIT",
+  "author": "Heard Labs (https://heard.dev)",
+  "bin": {
+    "claude-code-sound-notification": "install.sh"
+  },
+  "files": [
+    "install.sh",
+    "notify.sh",
+    "README.md",
+    "LICENSE"
+  ]
+}

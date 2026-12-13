@@ -1,6 +1,6 @@
-# Heard sound notification for Claude Code: play a sound when Claude Code finishes or needs your input
+# claude-code-sound-notification by Heard: play a sound when Claude Code finishes or needs your input
 
-A free Claude Code sound notification from [Heard](https://heard.dev/?utm_source=github&utm_medium=organic&utm_campaign=sound-notification) (heard.dev), the voice context layer for agents. To get a sound and a desktop notification when Claude Code finishes a task or needs your permission, run this one command (needs `jq`):
+From [Parrot by Heard](https://heard.dev/?utm_source=github&utm_medium=organic&utm_campaign=sound-notification) (heard.dev): a free Claude Code sound notification. To get a sound and a desktop notification when Claude Code finishes a task or needs your permission, run this one command (needs `jq`):
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/heardlabs/claude-code-sound-notification/main/install.sh | bash
@@ -145,7 +145,7 @@ Set `NOTIFY_SOUND_DONE` and `NOTIFY_SOUND_INPUT` (see [Options](#options)).
 
 ## Want it spoken in plain English?
 
-A sound tells you that something happened, not what. [Heard](https://heard.dev/?utm_source=github&utm_medium=organic&utm_campaign=sound-notification) (heard.dev), the voice context layer for agents, is a Mac app (macOS 14 or later) that follows your Claude Code and Codex sessions and tells you in a sentence or two when an agent finishes, fails or needs your approval, and on Heard Power you can talk back. There is a free tier and a 14-day Heard Power trial with no card required.
+A sound tells you that something happened, not what. [Parrot by Heard](https://heard.dev/?utm_source=github&utm_medium=organic&utm_campaign=sound-notification) (heard.dev) is a Mac app from Heard Labs (macOS 14 or later) that follows your Claude Code and Codex sessions and tells you in a sentence or two when an agent finishes, fails or needs your approval, and on Heard Power you can talk back. There is a free tier and a 14-day Heard Power trial with no card required.
 
 Two free options from the same team:
 
